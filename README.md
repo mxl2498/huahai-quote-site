@@ -2,6 +2,8 @@
 
 印刷品实时报价（网页版 + API）的产品介绍页，纯静态站点，由 GitHub Pages 托管。
 
+**官网在线地址：<https://mxl2498.github.io/huahai-quote-site/>**
+
 - 报价页：<http://124.220.21.103:8765/quote>
 - 接口文档：<http://124.220.21.103:8765/docs>
 
